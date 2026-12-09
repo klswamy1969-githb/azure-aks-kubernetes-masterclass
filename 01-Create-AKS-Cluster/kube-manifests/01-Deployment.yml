@@ -20,7 +20,7 @@ spec:
           ports:
             - containerPort: 80
 
-# 📌 Important Note on Docker Image:
+# 📌 Important Note on Docker Image: vs image
 #
 # 1. By default, the image used is:
 #      image: stacksimplify/kubenginx:1.0.0
